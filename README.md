@@ -1,4 +1,4 @@
-# InsightEngine
+<img src="https://raw.githubusercontent.com/DINESH-7S/DINESH-7S/main/assets/banner-insightengine.svg" alt="InsightEngine: RAG with page-cited answers and an evaluation harness" width="100%">
 
 [![CI](https://github.com/DINESH-7S/insightengine/actions/workflows/ci.yml/badge.svg)](https://github.com/DINESH-7S/insightengine/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
